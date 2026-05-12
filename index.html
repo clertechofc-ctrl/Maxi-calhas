@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maxi Calhas | Calhas, Rufos, Coifas e Pingadeiras</title>
+  <meta name="description" content="Maxi Calhas em Jundiaí. Fabricação e colocação de calhas, rufos, coifas, pingadeiras, tubulações, reforma de telhado e coberturas. Solicite seu orçamento sem compromisso." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --blue:#1e5fae;
+      --blue-2:#2f78d3;
+      --blue-3:#78b4ff;
+      --yellow:#f4d327;
+      --yellow-2:#ffe66b;
+      --dark:#143457;
+      --text:#17314f;
+      --muted:#667b90;
+      --bg:#f7fbff;
+      --line:rgba(30,95,174,.12);
+      --white:#ffffff;
+      --shadow:0 20px 45px rgba(23,49,79,.10);
+      --shadow-2:0 12px 28px rgba(23,49,79,.08);
+      --wa:#25d366;
+      --wa-2:#179447;
+    }
+
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:"Inter",sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(circle at 10% 0%, rgba(120,180,255,.16), transparent 26%),
+        linear-gradient(180deg, #ffffff 0%, #f6fbff 45%, #ffffff 100%);
+      overflow-x:hidden;
+    }
+
+    a{text-decoration:none;color:inherit}
+    img{display:block;max-width:100%}
+    button,input,textarea,select{font-family:inherit}
+
+    .container{width:min(1180px,calc(100% - 24px));margin:0 auto}
+    .section{padding:80px 0}
+
+    .tag{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:10px 16px;
+      border-radius:999px;
+      background:rgba(30,95,174,.08);
+      border:1px solid rgba(30,95,174,.12);
+      color:var(--blue);
+      font-size:12px;
+      font-weight:900;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+    }
+
+    .tag::before{
+      content:"";
+      width:8px;
+      height:8px;
+      border-radius:50%;
+      background:var(--yellow);
+      box-shadow:0 0 0 6px rgba(244,211,39,.14);
+    }
+
+    .section-top{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      text-align:center;
+      gap:12px;
+      margin-bottom:30px;
+    }
+
+    .section-title{
+      font-family:"Oswald",sans-serif;
+      font-size:clamp(34px,5vw,60px);
+      line-height:.96;
+      text-transform:uppercase;
+      letter-spacing:.03em;
+    }
+
+    .gradient{
+      background:linear-gradient(135deg,var(--blue),var(--blue-2),var(--yellow));
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+    }
+
+    .section-sub{
+      max-width:860px;
+      color:var(--muted);
+      font-size:15px;
+      line-height:1.8;
+    }
+
+    .btn{
+      position:relative;
+      overflow:hidden;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      min-height:54px;
+      padding:14px 24px;
+      border:none;
+      border-radius:14px;
+      cursor:pointer;
+      font-family:"Oswald",sans-serif;
+      font-size:16px;
+      font-weight:700;
+      text-transform:uppercase;
+      letter-spacing:.05em;
+      transition:.25s ease;
+      white-space:nowrap;
+    }
+
+    .btn:hover{transform:translateY(-2px)}
+    .btn::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(120deg,transparent,rgba(255,255,255,.28),transparent);
+      transform:translateX(-130%);
+      transition:.75s ease;
+    }
+    .btn:hover::before{transform:translateX(130%)}
+
+    .btn-blue{
+      background:linear-gradient(135deg,var(--blue),var(--blue-2),var(--blue-3));
+      color:#fff;
+      box-shadow:0 14px 30px rgba(30,95,174,.24);
+    }
+
+    .btn-yellow{
+      background:linear-gradient(135deg,var(--yellow),var(--yellow-2));
+      color:#17314f;
+      box-shadow:0 14px 30px rgba(244,211,39,.24);
+    }
+
+    .btn-outline{
+      background:#fff;
+      color:var(--blue);
+      border:1px solid rgba(30,95,174,.14);
+      box-shadow:var(--shadow-2);
+    }
+
+    .btn-wa{
+      background:linear-gradient(135deg,var(--wa),var(--wa-2));
+      color:#fff;
+      box-shadow:0 14px 30px rgba(37,211,102,.24);
+    }
+
+    .header{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      background:rgba(255,255,255,.88);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid var(--line);
+      box-shadow:0 10px 22px rgba(23,49,79,.05);
+    }
+
+    .nav{
+      min-height:82px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .brand-logo{
+      width:64px;
+      height:64px;
+      border-radius:50%;
+      overflow:hidden;
+      background:#fff;
+      border:2px solid rgba(30,95,174,.12);
+      box-shadow:0 0 0 5px rgba(244,211,39,.10),0 14px 28px rgba(23,49,79,.12);
+      animation:floatLogo 3.8s ease-in-out infinite;
+      transition:.3s ease;
+    }
+
+    .brand-logo:hover{transform:scale(1.06) rotate(-3deg)}
+    .brand-logo img{width:100%;height:100%;object-fit:cover;object-position:center}
+
+    .brand-text{
+      display:grid;
+      gap:4px;
+      line-height:1;
+    }
+
+    .brand-text strong{
+      font-family:"Oswald",sans-serif;
+      font-size:24px;
+      text-transform:uppercase;
+      letter-spacing:.04em;
+      color:var(--blue);
+    }
+
+    .brand-text small{
+      font-size:10px;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+      color:var(--muted);
+      font-weight:800;
+    }
+
+    .menu-wrap{
+      display:flex;
+      align-items:center;
+      gap:14px;
+    }
+
+    .menu{
+      display:flex;
+      align-items:center;
+      gap:18px;
+    }
+
+    .menu a{
+      font-family:"Oswald",sans-serif;
+      font-size:16px;
+      font-weight:700;
+      text-transform:uppercase;
+      letter-spacing:.05em;
+      color:#36506b;
+      transition:.2s;
+    }
+
+    .menu a:hover{color:var(--blue)}
+
+    .header-cta{
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+
+    .mobile-toggle{
+      display:none;
+      width:46px;
+      height:46px;
+      border:none;
+      border-radius:12px;
+      background:rgba(30,95,174,.08);
+      color:var(--blue);
+      font-size:22px;
+      cursor:pointer;
+    }
+
+    .hero{
+      position:relative;
+      min-height:92vh;
+      display:flex;
+      align-items:center;
+      overflow:hidden;
+      background:#0f2e4f;
+    }
+
+    .hero-video{
+      position:absolute;
+      inset:0;
+      z-index:0;
+      overflow:hidden;
+    }
+
+    .hero-video video{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      filter:brightness(.55) saturate(1.05);
+    }
+
+    .hero-video::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        linear-gradient(90deg, rgba(10,31,53,.88), rgba(10,31,53,.60), rgba(10,31,53,.74)),
+        linear-gradient(180deg, rgba(10,31,53,.18), rgba(10,31,53,.84));
+    }
+
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
+      background-size:42px 42px;
+      opacity:.22;
+      z-index:1;
+      pointer-events:none;
+    }
+
+    .hero-layout{
+      position:relative;
+      z-index:2;
+      display:grid;
+      grid-template-columns:1.02fr .98fr;
+      align-items:center;
+      gap:36px;
+      padding:120px 0 96px;
+    }
+
+    .hero-copy{
+      display:grid;
+      gap:18px;
+      max-width:760px;
+    }
+
+    .hero-badge{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      justify-self:start;
+      background:rgba(255,255,255,.12);
+      border:1px solid rgba(255,255,255,.16);
+      backdrop-filter:blur(12px);
+      border-radius:999px;
+      padding:11px 16px;
+      color:#fff;
+      font-weight:900;
+      font-size:12px;
+      text-transform:uppercase;
+      letter-spacing:.11em;
+    }
+
+    .hero-badge::before{
+      content:"";
+      width:9px;
+      height:9px;
+      border-radius:50%;
+      background:var(--yellow);
+      box-shadow:0 0 0 6px rgba(244,211,39,.12);
+    }
+
+    .hero-title{
+      font-family:"Oswald",sans-serif;
+      font-size:clamp(50px,8vw,104px);
+      line-height:.88;
+      letter-spacing:.03em;
+      text-transform:uppercase;
+      color:#fff;
+      text-shadow:0 14px 40px rgba(0,0,0,.28);
+    }
+
+    .hero-title .line-2{
+      display:block;
+      background:linear-gradient(135deg,#fff,#ffe97e,#ffd83d);
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+    }
+
+    .hero-sub{
+      max-width:720px;
+      font-size:clamp(18px,2vw,23px);
+      line-height:1.6;
+      color:#e8f4ff;
+    }
+
+    .hero-sub span{
+      color:#ffe97e;
+      font-weight:800;
+    }
+
+    .hero-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:14px;
+      margin-top:6px;
+    }
+
+    .hero-info{
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+      color:#d6eaff;
+      font-size:13px;
+      text-transform:uppercase;
+      letter-spacing:.10em;
+      font-weight:800;
+      margin-top:6px;
+    }
+
+    .hero-info b{color:#fff}
+
+    .hero-card{
+      justify-self:end;
+      width:min(380px,100%);
+      padding:24px;
+      border-radius:30px;
+      background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.08));
+      border:1px solid rgba(255,255,255,.18);
+      backdrop-filter:blur(16px);
+      box-shadow:var(--shadow);
+      display:grid;
+      gap:16px;
+      animation:floatCard 5.5s ease-in-out infinite;
+    }
+
+    .hero-card .mini-logo{
+      width:96px;
+      height:96px;
+      margin:0 auto;
+      border-radius:50%;
+      overflow:hidden;
+      border:2px solid rgba(255,255,255,.24);
+      background:#fff;
+    }
+
+    .hero-card .mini-logo img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    .hero-card h3{
+      font-family:"Oswald",sans-serif;
+      font-size:28px;
+      text-transform:uppercase;
+      line-height:1;
+      color:#fff;
+      text-align:center;
+    }
+
+    .hero-card p{
+      text-align:center;
+      color:#e5eff8;
+      line-height:1.7;
+      font-size:14px;
+    }
+
+    .phone-pill{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding:14px 18px;
+      border-radius:16px;
+      background:rgba(244,211,39,.18);
+      border:1px solid rgba(244,211,39,.24);
+      font-weight:900;
+      color:#fff;
+    }
+
+    .slider-section{
+      background:linear-gradient(180deg,#ffffff 0%,#f7fbff 100%);
+      border-top:1px solid var(--line);
+      border-bottom:1px solid var(--line);
+    }
+
+    .gallery-head{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap:14px;
+      margin-bottom:20px;
+    }
+
+    .gallery-text{
+      display:grid;
+      gap:10px;
+    }
+
+    .gallery-text h2{
+      font-family:"Oswald",sans-serif;
+      text-transform:uppercase;
+      font-size:clamp(32px,5vw,56px);
+      line-height:.95;
+    }
+
+    .gallery-text p{
+      max-width:760px;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.8;
+    }
+
+    .slider-controls{
+      display:flex;
+      gap:10px;
+      flex-shrink:0;
+    }
+
+    .slider-btn{
+      width:46px;
+      height:46px;
+      border:none;
+      border-radius:50%;
+      background:#fff;
+      color:var(--blue);
+      font-size:24px;
+      cursor:pointer;
+      border:1px solid rgba(30,95,174,.14);
+      box-shadow:var(--shadow-2);
+      transition:.2s;
+    }
+
+    .slider-btn:hover{
+      transform:translateY(-2px);
+      background:#eef7ff;
+    }
+
+    .work-slider{
+      display:grid;
+      grid-auto-flow:column;
+      grid-auto-columns:calc((100% - 14px)/2);
+      gap:14px;
+      overflow-x:auto;
+      scroll-behavior:smooth;
+      scrollbar-width:none;
+      -ms-overflow-style:none;
+      padding:4px 2px 12px;
+    }
+
+    .work-slider::-webkit-scrollbar{display:none}
+
+    .work-card{
+      position:relative;
+      overflow:hidden;
+      min-height:340px;
+      border-radius:24px;
+      background:#fff;
+      border:1px solid rgba(30,95,174,.10);
+      box-shadow:var(--shadow-2);
+    }
+
+    .work-card img{
+      width:100%;
+      height:340px;
+      object-fit:cover;
+      transition:transform .45s ease;
+    }
+
+    .work-card:hover img{transform:scale(1.05)}
+
+    .work-card::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(to top, rgba(20,52,87,.76), rgba(20,52,87,.04) 56%);
+      pointer-events:none;
+    }
+
+    .work-caption{
+      position:absolute;
+      left:14px;
+      right:14px;
+      bottom:14px;
+      z-index:2;
+      display:grid;
+      gap:4px;
+      color:#fff;
+    }
+
+    .work-caption strong{
+      font-family:"Oswald",sans-serif;
+      font-size:22px;
+      text-transform:uppercase;
+      letter-spacing:.04em;
+      line-height:1;
+    }
+
+    .work-caption span{
+      font-size:12px;
+      color:#eff8ff;
+      font-weight:700;
+      line-height:1.45;
+    }
+
+    .grid-3{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+    }
+
+    .grid-2{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+    }
+
+    .card{
+      background:#fff;
+      border:1px solid rgba(30,95,174,.10);
+      border-radius:24px;
+      padding:24px;
+      box-shadow:var(--shadow-2);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .card::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:radial-gradient(circle at 20% 0%, rgba(120,180,255,.12), transparent 34%);
+      pointer-events:none;
+    }
+
+    .icon{
+      width:58px;
+      height:58px;
+      border-radius:16px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(135deg,var(--blue),var(--blue-2),var(--blue-3));
+      color:#fff;
+      font-size:24px;
+      font-weight:900;
+      margin-bottom:14px;
+      box-shadow:0 12px 24px rgba(30,95,174,.18);
+    }
+
+    .card h3{
+      font-family:"Oswald",sans-serif;
+      font-size:28px;
+      text-transform:uppercase;
+      line-height:1;
+      margin-bottom:12px;
+      color:var(--text);
+    }
+
+    .card p{
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.8;
+      margin-bottom:16px;
+    }
+
+    .list{
+      display:grid;
+      gap:10px;
+      list-style:none;
+      margin-top:12px;
+      margin-bottom:18px;
+    }
+
+    .list li{
+      display:flex;
+      gap:10px;
+      align-items:flex-start;
+      color:#27445f;
+      font-size:14px;
+      line-height:1.6;
+      font-weight:700;
+    }
+
+    .list li::before{
+      content:"✦";
+      color:#d9b400;
+      font-weight:900;
+      margin-top:1px;
+    }
+
+    .contact-grid{
+      display:grid;
+      grid-template-columns:.95fr 1.05fr;
+      gap:18px;
+      align-items:stretch;
+    }
+
+    .map-card,.form-card{
+      background:#fff;
+      border:1px solid rgba(30,95,174,.10);
+      border-radius:26px;
+      overflow:hidden;
+      box-shadow:var(--shadow);
+    }
+
+    .map-info,.form-box{padding:24px}
+
+    .map-info h3,.form-box h3{
+      font-family:"Oswald",sans-serif;
+      font-size:34px;
+      text-transform:uppercase;
+      line-height:1;
+      margin:12px 0;
+      color:var(--text);
+    }
+
+    .map-info p,.form-box p{
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.8;
+    }
+
+    .map-frame{
+      width:100%;
+      height:380px;
+      border:0;
+    }
+
+    .form-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:12px;
+      margin-top:18px;
+    }
+
+    .full{grid-column:1/-1}
+
+    input,select,textarea{
+      width:100%;
+      min-height:52px;
+      border-radius:14px;
+      border:1px solid rgba(30,95,174,.12);
+      background:#f9fcff;
+      color:var(--text);
+      padding:0 16px;
+      font-size:14px;
+      outline:none;
+    }
+
+    textarea{
+      min-height:120px;
+      resize:vertical;
+      padding:14px 16px;
+    }
+
+    input:focus,select:focus,textarea:focus{
+      border-color:rgba(30,95,174,.48);
+      box-shadow:0 0 0 4px rgba(30,95,174,.10);
+    }
+
+    .footer{
+      padding:44px 0 90px;
+      background:#f8fbff;
+    }
+
+    .footer-grid{
+      display:grid;
+      grid-template-columns:1.1fr .9fr .9fr;
+      gap:22px;
+      padding-top:24px;
+      border-top:1px solid rgba(30,95,174,.10);
+    }
+
+    .footer-box h4{
+      font-family:"Oswald",sans-serif;
+      text-transform:uppercase;
+      font-size:22px;
+      margin-bottom:10px;
+      color:var(--text);
+    }
+
+    .footer-box p,.footer-box li,.footer-box a{
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.8;
+    }
+
+    .footer-box ul{
+      list-style:none;
+      display:grid;
+      gap:6px;
+    }
+
+    .footer-bottom{
+      display:flex;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      gap:12px;
+      margin-top:18px;
+      padding-top:18px;
+      border-top:1px solid rgba(30,95,174,.10);
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .wa-float{
+      position:fixed;
+      right:16px;
+      bottom:16px;
+      z-index:1200;
+      width:64px;
+      height:64px;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(135deg,var(--wa),var(--wa-2));
+      color:#fff;
+      box-shadow:0 18px 40px rgba(37,211,102,.35);
+      animation:floatLogo 2.8s ease-in-out infinite;
+    }
+
+    .wa-float svg{
+      width:32px;
+      height:32px;
+    }
+
+    @keyframes floatLogo{
+      0%,100%{transform:translateY(0)}
+      50%{transform:translateY(-5px)}
+    }
+
+    @keyframes floatCard{
+      0%,100%{transform:translateY(0)}
+      50%{transform:translateY(-12px)}
+    }
+
+    @media(max-width:1050px){
+      .menu{
+        position:absolute;
+        top:82px;
+        left:12px;
+        right:12px;
+        background:#fff;
+        border:1px solid rgba(30,95,174,.12);
+        border-radius:18px;
+        box-shadow:var(--shadow);
+        padding:16px;
+        display:none;
+        flex-direction:column;
+        align-items:flex-start;
+      }
+
+      .menu.open{display:flex}
+      .mobile-toggle{
+        display:inline-flex;
+        align-items:center;
+        justify-content:center;
+      }
+
+      .header-cta{display:none}
+      .hero-layout{
+        grid-template-columns:1fr;
+        text-align:center;
+      }
+
+      .hero-copy{
+        justify-items:center;
+        margin:0 auto;
+      }
+
+      .hero-badge{justify-self:center}
+      .hero-actions,.hero-info{justify-content:center}
+      .hero-card{justify-self:center}
+      .grid-3,.grid-2,.contact-grid,.footer-grid{
+        grid-template-columns:1fr;
+      }
+
+      .work-slider{
+        grid-auto-columns:84%;
+      }
+
+      .map-frame{height:320px}
+    }
+
+    @media(max-width:760px){
+      .section{padding:60px 0}
+      .hero{min-height:auto}
+      .hero-layout{padding:110px 0 82px}
+      .hero-title{font-size:44px}
+      .hero-sub{font-size:18px}
+      .work-card img,.work-card{
+        height:290px;
+        min-height:290px;
+      }
+      .form-grid{grid-template-columns:1fr}
+      .gallery-head{
+        align-items:flex-start;
+        flex-direction:column;
+      }
+      .hero-actions .btn{
+        width:100%;
+      }
+      .hero-card{
+        display:none;
+      }
+      .brand-text strong{font-size:20px}
+      .brand-text small{font-size:9px}
+      .brand-logo{width:58px;height:58px}
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="#inicio" class="brand">
+        <div class="brand-logo">
+          <img src="assets/logo.jpg" alt="Logo Maxi Calhas">
+        </div>
+        <div class="brand-text">
+          <strong>Maxi Calhas</strong>
+          <small>Calhas • Rufos • Coifas</small>
+        </div>
+      </a>
+
+      <div class="menu-wrap">
+        <nav class="menu" id="menu">
+          <a href="#inicio">Início</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </nav>
+
+        <div class="header-cta">
+          <button class="btn btn-yellow" onclick="abrirWhatsApp('Topo orçamento','Olá, quero solicitar um orçamento sem compromisso.')">Orçamento</button>
+          <button class="btn btn-wa" onclick="abrirWhatsApp('Topo WhatsApp','Olá, quero falar com a Maxi Calhas.')">WhatsApp</button>
+        </div>
+
+        <button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-video">
+        <video autoplay muted loop playsinline>
+          <source src="assets/hero.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="hero-badge">Orçamento sem compromisso</div>
+
+          <h1 class="hero-title">
+            Maxi
+            <span class="line-2">Calhas</span>
+          </h1>
+
+          <p class="hero-sub">
+            Soluções em <span>calhas, rufos, coifas, pingadeiras e tubulações</span>, além de reforma de telhado, coberturas, fabricação e colocação de calhas com mão de obra especializada.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-yellow" onclick="abrirWhatsApp('Hero orçamento','Olá, quero solicitar um orçamento sem compromisso.')">Solicitar orçamento</button>
+            <a class="btn btn-outline" href="#galeria">Ver trabalhos</a>
+            <button class="btn btn-wa" onclick="abrirWhatsApp('Hero WhatsApp','Olá, quero atendimento pelo WhatsApp.')">Chamar no WhatsApp</button>
+          </div>
+
+          <div class="hero-info">
+            <span><b>Jundiaí - SP</b></span>
+            <span>•</span>
+            <span>Calhas • Rufos • Pingadeiras • Coifas</span>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="mini-logo">
+            <img src="assets/logo.jpg" alt="Logo Maxi Calhas">
+          </div>
+          <h3>Peças até 8m sem emendas</h3>
+          <p>
+            Trabalhamos com bobininhas galvanizadas, ótimos preços, qualidade e diversos cortes para atender a sua necessidade.
+          </p>
+          <div class="phone-pill">☎ (11) 99993-7110</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section slider-section" id="galeria">
+      <div class="container">
+        <div class="gallery-head">
+          <div class="gallery-text">
+            <span class="tag">Galeria</span>
+            <h2>Nossos <span class="gradient">trabalhos</span></h2>
+            <p>
+              Veja alguns exemplos dos serviços realizados pela Maxi Calhas. As imagens passam automaticamente para o lado e você também pode navegar pelas setas.
+            </p>
+          </div>
+
+          <div class="slider-controls">
+            <button class="slider-btn" onclick="moveSlider(-1)">‹</button>
+            <button class="slider-btn" onclick="moveSlider(1)">›</button>
+          </div>
+        </div>
+
+        <div class="work-slider" id="workSlider">
+          <article class="work-card">
+            <img src="assets/foto-1.jpg" alt="Trabalho 1">
+            <div class="work-caption">
+              <strong>Calhas</strong>
+              <span>Fabricação e colocação com acabamento e qualidade.</span>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <img src="assets/foto-2.jpg" alt="Trabalho 2">
+            <div class="work-caption">
+              <strong>Rufos</strong>
+              <span>Proteção e funcionalidade para o seu projeto.</span>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <img src="assets/foto-3.jpg" alt="Trabalho 3">
+            <div class="work-caption">
+              <strong>Coifas & Pingadeiras</strong>
+              <span>Soluções sob medida com mão de obra especializada.</span>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <img src="assets/foto-4.jpg" alt="Trabalho 4">
+            <div class="work-caption">
+              <strong>Maxi Calhas</strong>
+              <span>Qualidade, parceria e orçamento sem compromisso.</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="servicos">
+      <div class="container">
+        <div class="section-top">
+          <span class="tag">Serviços</span>
+          <h2 class="section-title">O que a <span class="gradient">Maxi Calhas</span> faz</h2>
+          <p class="section-sub">
+            Serviços completos para proteção, acabamento e estrutura do seu imóvel, com soluções práticas, resistentes e sob medida.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="icon">🏠</div>
+            <h3>Calhas & Rufos</h3>
+            <p>
+              Fabricação e colocação de calhas e rufos, ajudando no escoamento correto da água e na proteção do imóvel.
+            </p>
+            <button class="btn btn-outline" onclick="abrirWhatsApp('Serviço - Calhas e Rufos','Olá, tenho interesse em calhas e rufos.')">Quero esse serviço</button>
+          </div>
+
+          <div class="card">
+            <div class="icon">🔩</div>
+            <h3>Coifas & Tubulações</h3>
+            <p>
+              Produção e instalação de coifas, tubulações e soluções metálicas personalizadas com foco em qualidade.
+            </p>
+            <button class="btn btn-outline" onclick="abrirWhatsApp('Serviço - Coifas e Tubulações','Olá, tenho interesse em coifas e tubulações.')">Quero esse serviço</button>
+          </div>
+
+          <div class="card">
+            <div class="icon">🛠️</div>
+            <h3>Telhado & Coberturas</h3>
+            <p>
+              Reforma de telhado, coberturas de telha trapezoidal e telhas sanduíche galvalume com mão de obra especializada.
+            </p>
+            <button class="btn btn-outline" onclick="abrirWhatsApp('Serviço - Telhado e Coberturas','Olá, tenho interesse em reforma de telhado ou coberturas.')">Quero esse serviço</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="container grid-2">
+        <div class="card">
+          <span class="tag">Sobre a empresa</span>
+          <h3 style="margin-top:12px;">Atendimento com compromisso</h3>
+          <p>
+            A Maxi Calhas atende em Jundiaí com foco em qualidade, bom atendimento e orçamento sem compromisso, oferecendo soluções sob medida para diferentes tipos de projeto.
+          </p>
+
+          <ul class="list">
+            <li>Calhas, rufos, coifas e pingadeiras</li>
+            <li>Tubulações e coberturas</li>
+            <li>Reforma de telhado</li>
+            <li>Peças de até 8m sem emendas</li>
+            <li>Mão de obra especializada</li>
+          </ul>
+
+          <button class="btn btn-blue" onclick="abrirWhatsApp('Sobre a empresa','Olá, quero conhecer melhor os serviços da Maxi Calhas.')">Falar com a equipe</button>
+        </div>
+
+        <div class="card">
+          <span class="tag">Diferenciais</span>
+          <h3 style="margin-top:12px;">Por que escolher a Maxi Calhas</h3>
+          <p>
+            Uma solução prática para quem busca material de qualidade, experiência no serviço e atendimento rápido pelo WhatsApp.
+          </p>
+
+          <ul class="list">
+            <li>Bobininhas galvanizadas</li>
+            <li>Ótimos preços e qualidade</li>
+            <li>Diversos cortes disponíveis</li>
+            <li>Atendimento em Jundiaí</li>
+            <li>Orçamento sem compromisso</li>
+          </ul>
+
+          <button class="btn btn-yellow" onclick="abrirWhatsApp('Diferenciais','Olá, quero solicitar um orçamento com a Maxi Calhas.')">Pedir orçamento</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="container contact-grid">
+        <div class="map-card">
+          <div class="map-info">
+            <span class="tag">Endereço</span>
+            <h3>Atendimento em <span class="gradient">Jundiaí</span></h3>
+            <p>
+              Senador Teotônio Brandão Vilela, 200<br>
+              Jundiaí - SP<br>
+              CEP 13205-220
+            </p>
+            <p style="margin-top:12px;">
+              E-mail: maxicalhas@uol.com.br
+            </p>
+          </div>
+
+          <iframe
+            class="map-frame"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Senador%20Teot%C3%B4nio%20Brand%C3%A3o%20Vilela%20200%20Jundia%C3%AD%20SP&output=embed">
+          </iframe>
+        </div>
+
+        <div class="form-card">
+          <div class="form-box">
+            <span class="tag">Contato rápido</span>
+            <h3>Peça seu <span class="gradient">orçamento</span></h3>
+            <p>
+              Preencha os dados e o WhatsApp abrirá com uma mensagem pronta para facilitar o seu atendimento.
+            </p>
+
+            <form class="form-grid" onsubmit="enviarFormulario(event)">
+              <input type="text" name="nome" placeholder="Seu nome" required>
+              <input type="tel" name="telefone" placeholder="Seu WhatsApp" required>
+
+              <select name="servico" required>
+                <option value="">Tipo de serviço</option>
+                <option>Calhas</option>
+                <option>Rufos</option>
+                <option>Coifas</option>
+                <option>Pingadeiras</option>
+                <option>Tubulações</option>
+                <option>Reforma de telhado</option>
+                <option>Cobertura</option>
+              </select>
+
+              <input type="text" name="cidade" placeholder="Cidade / Bairro">
+
+              <textarea class="full" name="mensagem" placeholder="Descreva o que você precisa..."></textarea>
+
+              <button class="btn btn-wa full" type="submit">Enviar para WhatsApp</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-box">
+            <h4>Maxi Calhas</h4>
+            <p>
+              Soluções em calhas, rufos, coifas, pingadeiras, tubulações, reforma de telhado e coberturas em Jundiaí.
+            </p>
+          </div>
+
+          <div class="footer-box">
+            <h4>Menu</h4>
+            <ul>
+              <li><a href="#inicio">Início</a></li>
+              <li><a href="#galeria">Galeria</a></li>
+              <li><a href="#servicos">Serviços</a></li>
+              <li><a href="#sobre">Sobre</a></li>
+              <li><a href="#contato">Contato</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-box">
+            <h4>Contato</h4>
+            <ul>
+              <li>WhatsApp: (11) 99993-7110</li>
+              <li>Fixo: (11) 4537-1185</li>
+              <li>E-mail: maxicalhas@uol.com.br</li>
+              <li>Jundiaí - SP</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Maxi Calhas - Todos os direitos reservados</p>
+          <p>Site criado para apresentação e captação de clientes</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <a class="wa-float" href="#" onclick="abrirWhatsApp('Botão flutuante','Olá, quero solicitar um orçamento com a Maxi Calhas.')" aria-label="WhatsApp">
+    <svg viewBox="0 0 32 32" fill="currentColor">
+      <path d="M16.02 3.2A12.68 12.68 0 0 0 5.09 22.3L3.2 28.8l6.68-1.76a12.62 12.62 0 0 0 6.12 1.56h.01A12.7 12.7 0 0 0 16.02 3.2Zm7.47 17.94c-.31.88-1.56 1.62-2.22 1.73-.57.09-1.3.13-2.1-.13-.48-.15-1.1-.35-1.89-.69-3.33-1.44-5.5-4.8-5.67-5.02-.17-.22-1.35-1.8-1.35-3.43 0-1.63.86-2.44 1.16-2.77.3-.33.66-.41.88-.41h.63c.2.01.48-.08.75.57.29.7.98 2.4 1.07 2.57.09.17.15.37.03.59-.11.22-.17.36-.34.56-.17.2-.36.45-.51.61-.17.17-.35.36-.15.71.2.35.88 1.45 1.89 2.35 1.3 1.16 2.39 1.52 2.74 1.69.35.17.55.14.75-.09.2-.23.86-1 1.09-1.35.23-.35.46-.29.78-.17.32.12 2.03.96 2.38 1.13.35.17.58.26.67.4.09.14.09.81-.22 1.69Z"/>
+    </svg>
+  </a>
+
+  <script>
+    const WHATSAPP = "5511999937110";
+
+    function toggleMenu(){
+      document.getElementById("menu").classList.toggle("open");
+    }
+
+    document.querySelectorAll(".menu a").forEach(link=>{
+      link.addEventListener("click",()=>{
+        document.getElementById("menu").classList.remove("open");
+      });
+    });
+
+    function abrirWhatsApp(botao, interesse){
+      const texto =
+`Olá, vim pelo site da Maxi Calhas.
+
+Botão clicado: ${botao}
+Interesse: ${interesse}`;
+
+      window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`, "_blank");
+    }
+
+    function enviarFormulario(event){
+      event.preventDefault();
+
+      const form = event.target;
+      const nome = form.nome.value.trim();
+      const telefone = form.telefone.value.trim();
+      const servico = form.servico.value.trim();
+      const cidade = form.cidade.value.trim();
+      const mensagem = form.mensagem.value.trim();
+
+      const texto =
+`Olá, vim pelo site da Maxi Calhas e quero um orçamento.
+
+Nome: ${nome}
+WhatsApp: ${telefone}
+Serviço: ${servico}
+Cidade/Bairro: ${cidade}
+Mensagem: ${mensagem}`;
+
+      window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`, "_blank");
+    }
+
+    const slider = document.getElementById("workSlider");
+    let autoSlide;
+
+    function moveSlider(direction){
+      const amount = Math.min(slider.clientWidth * 0.85, 420);
+      slider.scrollBy({ left: amount * direction, behavior: "smooth" });
+    }
+
+    function startAutoSlide(){
+      stopAutoSlide();
+
+      autoSlide = setInterval(()=>{
+        slider.scrollLeft += 1.6;
+
+        if(slider.scrollLeft + slider.clientWidth >= slider.scrollWidth - 3){
+          slider.scrollLeft = 0;
+        }
+      }, 16);
+    }
+
+    function stopAutoSlide(){
+      clearInterval(autoSlide);
+    }
+
+    startAutoSlide();
+
+    slider.addEventListener("mouseenter", stopAutoSlide);
+    slider.addEventListener("mouseleave", startAutoSlide);
+    slider.addEventListener("touchstart", stopAutoSlide, { passive:true });
+    slider.addEventListener("touchend", startAutoSlide);
+  </script>
+</body>
+</html>
